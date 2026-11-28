@@ -1,4 +1,4 @@
-# Emerson Quijada `~/migattedev`
+# Emerson Rafael `~/migattedev`
 
 **Arquitectura de Software · Soluciones Digitales** | Desarrollo Backend & Full-Stack · Perú
 
@@ -36,7 +36,7 @@ diseno       = ["Minimalismo Zen Enterprise", "Material Design 3 (m3.material.io
 
 [datos_e_infra]
 motores      = ["PostgreSQL", "MySQL"]
-contenedores = ["Docker"]
+contenedores = ["Docker", "DigitalOcean"]
 
 [flujo_y_entorno]
 sistema      = "Linux (Arch / Entorno terminal)"
@@ -56,7 +56,7 @@ herramientas = ["Git", "Postman", "Bruno", "Swagger / OpenAPI"]
 ---
 
 ```bash
-# $echo$CONTACTO
+# $ cat contacto.txt
 > Abierto a oportunidades Backend / Full-Stack y desarrollo de soluciones a medida.
 > emersontec147@gmail.com | [https://migattedev.me](https://migattedev.me)
 ```
