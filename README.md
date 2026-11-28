@@ -7,8 +7,8 @@
 ```yaml
 # $ cat perfil.yml
 rol:            Desarrollador Backend & Full-Stack
-enfoque:        Arquitectura Hexagonal · DDD · APIs REST · Sistemas UI
-entorno:        Linux · IntelliJ IDEA · Postman / Bruno
+enfoque:        Arquitectura Hexagonal · DDD · Concurrencia · Sistemas UI
+entorno:        Linux · IntelliJ IDEA · Docker · Postman / Bruno
 idiomas:        Español (nativo) · Inglés técnico (lectura de documentación)
 disponibilidad: Roles remotos o híbridos (Perú / LATAM) · Proyectos freelance
 ```
@@ -17,9 +17,9 @@ disponibilidad: Roles remotos o híbridos (Perú / LATAM) · Proyectos freelance
 
 | Proyecto | Qué resuelve y arquitectura | Stack principal | Enlaces |
 | :--- | :--- | :--- | :--- |
-| **Importaciones DENRAF** | Sistema ERP / POS full-stack para gestión comercial, ventas e inventario, con arquitectura desacoplada por capas (`infrastructure/web` para controladores y DTOs). | Java · Spring Boot · PostgreSQL · TypeScript | [Backend](https://github.com/Emerson147/denraf-backend)<br>[Frontend](https://github.com/Emerson147/denraf-frontend)<br>[App (Login)](https://tiendas-denraf.vercel.app/login) |
-| **Calzados La Peruanita** | Sistema full-stack de ventas, stock y control operativo para comercio minorista, separado en API REST y cliente web independiente. | Java · Spring Boot · MySQL / PostgreSQL · TypeScript | [Backend](https://github.com/Emerson147/la-peruanita-backend)<br>[Frontend](https://github.com/Emerson147/la-peruanita-frontend)<br>[App (Login)](https://la-peruanita-frontend.vercel.app/login) |
-| **M3 Expressive Laboratory** | Laboratorio interactivo de componentes y sistema de diseño (*Minimalista Zen Enterprise*) basado en Material Design 3 Expressive. | TypeScript · React / Next.js · Tailwind CSS · M3 | [Repositorio](https://github.com/Emerson147/m3-expresive-laboratory)<br>[Demo en vivo](https://m3-expresive-laboratory.vercel.app/overview) |
+| **Importaciones DENRAF** | Sistema ERP / POS full-stack para gestión comercial, ventas e inventario. Evolución backend con **Arquitectura Hexagonal + DDD** (`infrastructure/web`), manejo de **concurrencia y gestión transaccional**, integrado a un frontend bajo estética **Minimalismo Zen**. | Java · Spring Boot · PostgreSQL · Docker · Angular · Tailwind CSS | [Backend](https://github.com/Emerson147/denraf-backend)<br>[Frontend](https://github.com/Emerson147/denraf-frontend)<br>[App (Login)](https://tiendas-denraf.vercel.app/login) |
+| **Calzados La Peruanita** | Sistema full-stack de ventas, stock y control operativo para comercio minorista. Comparte base visual **Minimalismo Zen** y núcleo backend desacoplado con integridad transaccional, adaptado al flujo del negocio. | Java · Spring Boot · PostgreSQL · Docker · Angular · Tailwind CSS | [Backend](https://github.com/Emerson147/la-peruanita-backend)<br>[Frontend](https://github.com/Emerson147/la-peruanita-frontend)<br>[App (Login)](https://la-peruanita-frontend.vercel.app/login) |
+| **M3 Expressive Laboratory** | Laboratorio interactivo en Angular que traslada la especificación oficial de **Material Design 3 (`m3.material.io`)** a la web usando **CSS nativo** (sin dependencias externas de animación) para tokens, estados y movimiento. | Angular · TypeScript · CSS Nativo · Material Design 3 | [Repositorio](https://github.com/Emerson147/m3-expresive-laboratory)<br>[Demo en vivo](https://m3-expresive-laboratory.vercel.app/overview) |
 
 ## `$ cat stack.toml`
 
@@ -27,18 +27,20 @@ disponibilidad: Roles remotos o híbridos (Perú / LATAM) · Proyectos freelance
 [backend]
 lenguaje     = "Java 17+"
 ecosistema   = ["Spring Boot", "Spring Security", "Hibernate / JPA", "Maven"]
-arquitectura = ["Arquitectura Hexagonal", "DDD", "APIs REST", "Multi-Tenant"]
+arquitectura = ["Arquitectura Hexagonal", "DDD", "APIs REST"]
+ingenieria   = ["Concurrencia", "Gestión Transaccional", "Código Limpio"]
 
 [frontend_y_ui]
-tecnologias  = ["TypeScript", "Angular", "Next.js", "Tailwind CSS"]
-diseno       = ["Material Design 3", "Sistemas de Diseño", "UI Enterprise"]
+tecnologias  = ["Angular", "TypeScript", "CSS Nativo", "Tailwind CSS"]
+diseno       = ["Minimalismo Zen Enterprise", "Material Design 3 (m3.material.io)"]
 
-[datos]
+[datos_e_infra]
 motores      = ["PostgreSQL", "MySQL"]
+contenedores = ["Docker"]
 
 [flujo_y_entorno]
 sistema      = "Linux (Arch / Entorno terminal)"
-herramientas = ["Git", "Postman", "Bruno", "Swagger / OpenAPI", "Docker"]
+herramientas = ["Git", "Postman", "Bruno", "Swagger / OpenAPI"]
 ```
 
 ## `$ cat trayectoria.log`
