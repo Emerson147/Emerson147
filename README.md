@@ -30,7 +30,7 @@ ecosistema   = ["Spring Boot", "Spring Security", "Hibernate / JPA", "Maven"]
 arquitectura = ["Arquitectura Hexagonal", "DDD", "APIs REST", "Multi-Tenant"]
 
 [frontend_y_ui]
-tecnologias  = ["TypeScript", "React", "Next.js", "Tailwind CSS"]
+tecnologias  = ["TypeScript", "Angular", "Next.js", "Tailwind CSS"]
 diseno       = ["Material Design 3", "Sistemas de Diseño", "UI Enterprise"]
 
 [datos]
